@@ -3,147 +3,151 @@ export default function TermsAndConditions() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Zaman Atlası Şartlar ve Koşullar
+          Time Atlas Terms and Conditions
         </h1>
-        <p className="text-sm mb-8 text-gray-500">
-          Son Güncelleme: 1 Mayıs 2026
-        </p>
+        <p className="text-sm mb-8 text-gray-500">Last Updated: May 1, 2026</p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              1. Sözleşmenin Kabulü
+              1. Agreement to Terms
             </h2>
             <p>
-              Zaman Atlası adlı mobil uygulamayı indirerek, kurarak veya
-              kullanarak bu Şartlar ve Koşullar&#39;ı okuduğunuzu, anladığınızı
-              ve bunlara bağlı kalmayı kabul ettiğinizi beyan edersiniz. Eğer bu
-              şartların herhangi bir bölümünü kabul etmiyorsanız, lütfen
-              uygulamayı kullanmayı derhal bırakın.
+              By downloading, installing, or using the mobile application named
+              Time Atlas, you declare that you have read, understood, and agree
+              to be bound by these Terms and Conditions. If you do not agree
+              with any part of these terms, please stop using the application
+              immediately.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              2. Hizmetin Doğası ve Sorumluluk Reddi
+              2. Nature of Service and Disclaimer
             </h2>
             <p className="mb-4">
-              Zaman Atlası, kullanıcılara belirli konumların geçmişteki
-              durumları hakkında bilgi (yapay zeka destekli içerik ve tarihi
-              veriler) sunan eğitim ve eğlence amaçlı bir araçtır.
+              Time Atlas is an educational and entertainment tool that provides
+              users with information about the historical states of specific
+              locations (AI-supported content and historical data).
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
-                <strong className="text-gray-900">Veri Doğruluğu:</strong>{" "}
-                Uygulama tarafından sunulan tarihi içeriklerin mutlak
-                doğruluğunu veya eksiksizliğini garanti etmiyoruz. Uygulama
-                içerisindeki bilgiler, akademik araştırmalar veya resmi belgeler
-                yerine kullanılamaz.
+                <strong className="text-gray-900">Data Accuracy:</strong> We do
+                not guarantee the absolute accuracy or completeness of the
+                historical content provided by the App. The information within
+                the App cannot be used as a substitute for academic research or
+                official documents.
               </li>
               <li>
-                <strong className="text-gray-900">Kullanım Amacı:</strong> Bu
-                hizmet yalnızca kişisel ve ticari olmayan kullanımınız içindir.
+                <strong className="text-gray-900">Intended Use:</strong> This
+                service is for your personal and non-commercial use only.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              3. Kullanıcı Hesapları ve Sorumluluklar
+              3. User Accounts and Responsibilities
             </h2>
             <p className="mb-4">
-              Uygulamanın özelliklerinden tam olarak yararlanabilmek için bir
-              hesap oluşturmanız gerekmektedir.
+              You are required to create an account to fully utilize the
+              App&#39;s features.
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>
-                Hesap bilgilerinizin (şifre vb.) gizliliğini korumak tamamen
-                sizin sorumluluğunuzdadır.
+                You are entirely responsible for maintaining the confidentiality
+                of your account information (password, etc.).
               </li>
               <li>
-                Hesabınız üzerinden gerçekleştirilen her türlü etkinlikten siz
-                sorumlu sayılırsınız.
+                You are responsible for any and all activities that occur under
+                your account.
               </li>
               <li>
-                Kayıt olurken yanıltıcı veya yanlış bilgi vermemeniz
-                gerekmektedir.
+                You must not provide misleading or false information when
+                registering.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              4. Krediler ve Reklam Sistemi (Uygulama Ekonomisi)
+              4. Credits and Ad System (App Economy)
             </h2>
             <p className="mb-4">
-              Uygulamamız hem ücretsiz (&quot;Free Credits&quot; - Reklam
-              destekli) hem de premium özellikleri bir arada sunabilir.
+              Our App may offer a combination of both free (&quot;Free
+              Credits&quot; - ad-supported) and premium features.
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
-                Kullanıcılara tanınan ücretsiz günlük arama hakları veya reklam
-                izleme yoluyla kazanılan (&quot;Ad Credits&quot;) haklar,
-                tarafımızca önceden haber verilmeksizin değiştirilebilir veya
-                sınırlandırılabilir.
+                Free daily search allocations granted to users or credits earned
+                by watching ads (&quot;Ad Credits&quot;) may be changed or
+                limited by us at any time without prior notice.
               </li>
               <li>
-                Kazanılan krediler paraya çevrilemez, üçüncü kişilere
-                devredilemez veya başka bir hizmette kullanılamaz.
+                Earned credits cannot be converted into real money, transferred
+                to third parties, or used in any other service.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              5. Fikri Mülkiyet Hakları
+              5. Intellectual Property Rights
             </h2>
             <p>
-              Uygulamanın tüm içeriği, tasarımı, metinleri, grafikleri,
-              algoritmaları ve yazılım kodları Fatih Karaşoğlu&apos;na veya
-              lisansörlerine aittir ve uluslararası telif hakları ile
-              korunmaktadır. Uygulamayı kopyalayamaz, değiştiremez veya tersine
-              mühendislik yapamazsınız.
+              All content, design, texts, graphics, algorithms, and software
+              codes of the App belong to{" "}
+              <a
+                href="https://www.linkedin.com/in/fatihkarasoglu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
+              >
+                Fatih Karaşoğlu
+              </a>{" "}
+              or its licensors and are protected by international copyright
+              laws. You may not copy, modify, or reverse engineer the App.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              6. Hizmetin Sonlandırılması
+              6. Termination of Service
             </h2>
             <p>
-              Zaman Atlası, dilediği zaman, önceden bildirimde bulunmaksızın ve
-              tamamen kendi takdirine bağlı olarak, bu şartları ihlal ettiğinizi
-              tespit etmesi halinde uygulamanın kullanımını durdurma, hesabınızı
-              askıya alma veya kalıcı olarak silme hakkını saklı tutar.
+              Time Atlas reserves the right to stop the use of the App, suspend
+              your account, or permanently delete it at any time, without prior
+              notice and at its sole discretion, if it determines that you have
+              violated these terms.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              7. Değişiklikler
+              7. Changes
             </h2>
             <p>
-              Bu Şartlar ve Koşullar&#39;ı herhangi bir zamanda
-              güncelleyebiliriz. Önemli değişiklikler yapılması durumunda
-              uygulamanın içinden veya diğer kanallarla size bildirimde
-              bulunacağız. Güncellemelerden sonra uygulamayı kullanmaya devam
-              etmeniz, yeni şartları kabul ettiğiniz anlamına gelir.
+              We may update these Terms and Conditions at any time. In the event
+              of significant changes, we will notify you within the App or
+              through other channels. By continuing to use the App after
+              updates, you accept the new terms.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              8. İletişim
+              8. Contact
             </h2>
             <p>
-              Bu Şartlar ve Koşullar ile ilgili her türlü sorunuz için bizimle{" "}
+              For any questions regarding these Terms and Conditions, you can
+              contact us at{" "}
               <a
                 href="mailto:nordikvictor.01@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
               >
                 nordikvictor.01@gmail.com
-              </a>{" "}
-              adresi üzerinden iletişime geçebilirsiniz.
+              </a>
+              .
             </p>
           </section>
         </div>

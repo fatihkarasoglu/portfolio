@@ -3,145 +3,134 @@ export default function PrivacyPolicy() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Zaman Atlası Gizlilik Politikası
+          Time Atlas Privacy Policy
         </h1>
-        <p className="text-sm mb-8 text-gray-500">
-          Son Güncelleme: 1 Mayıs 2026
-        </p>
+        <p className="text-sm mb-8 text-gray-500">Last Updated: May 1, 2026</p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              1. Giriş
+              1. Introduction
             </h2>
             <p>
-              Zaman Atlası (&quot;Uygulama&quot;, &quot;biz&quot;,
-              &quot;bize&quot; veya &quot;bizim&quot;), gizliliğinize büyük önem
-              vermektedir. Bu Gizlilik Politikası, mobil uygulamamızı
-              kullanırken kişisel bilgilerinizin nasıl toplandığını,
-              kullanıldığını ve korunduğunu açıklar. Uygulamamızı kullanarak, bu
-              politikada belirtilen veri işleme faaliyetlerini kabul etmiş
-              olursunuz.
+              Time Atlas (&quot;App&quot;, &quot;we&quot;, &quot;us&quot;, or
+              &quot;our&quot;) strongly respects your privacy. This Privacy
+              Policy explains how your personal information is collected, used,
+              and safeguarded when you use our mobile application. By using our
+              App, you consent to the data processing activities described in
+              this policy.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              2. Topladığımız Bilgiler
+              2. Information We Collect
             </h2>
             <p className="mb-4">
-              Uygulamamızın temel işlevlerini sağlamak ve hizmetlerimizi
-              iyileştirmek için aşağıdaki veri türlerini işleyebiliriz:
+              To provide the core functionalities of our App and improve our
+              services, we may process the following types of data:
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
-                <strong className="text-gray-900">Hesap Bilgileri:</strong>{" "}
-                Uygulamaya kayıt olduğunuzda, kullanıcı adınızı, e-posta
-                adresinizi ve şifrenizi güvenli bir şekilde oluştururuz.
+                <strong className="text-gray-900">Account Information:</strong>{" "}
+                When you register for the App, we securely create your username,
+                email address, and password.
               </li>
               <li>
                 <strong className="text-gray-900">
-                  Kullanım Verileri ve Arama Geçmişi:
+                  Usage Data and Search History:
                 </strong>{" "}
-                Size daha hızlı ve kişiselleştirilmiş sonuçlar sunabilmek
-                (önbellekleme/cache) amacıyla, uygulama içinde arattığınız
-                konumlar ve tarih aralıkları anonimleştirilerek sistemlerimizde
-                tutulabilir.
+                To provide you with faster and more personalized results
+                (caching), the locations and date ranges you search within the
+                App may be stored in our systems in an anonymized format.
               </li>
               <li>
-                <strong className="text-gray-900">Cihaz Bilgileri:</strong>{" "}
-                Uygulama performansını ölçmek ve sorunları gidermek amacıyla IP
-                adresiniz, cihaz modeliniz, işletim sistemi sürümünüz ve reklam
-                tanımlayıcılarınız (IDFA/AAID) anonim olarak toplanabilir.
+                <strong className="text-gray-900">Device Information:</strong>{" "}
+                To measure app performance and troubleshoot issues, your IP
+                address, device model, operating system version, and advertising
+                identifiers (IDFA/AAID) may be collected anonymously.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              3. Bilgilerinizi Nasıl Kullanıyoruz?
+              3. How We Use Your Information
             </h2>
             <p className="mb-4">
-              Topladığımız bilgileri şu amaçlarla kullanırız:
+              We use the collected information for the following purposes:
             </p>
             <ul className="list-disc pl-6 space-y-2">
-              <li>Hesabınızı oluşturmak, yönetmek ve güvenliğini sağlamak.</li>
+              <li>To create, manage, and secure your account.</li>
               <li>
-                Uygulamanın temel arama ve tarihsel bilgi sunma işlevlerini
-                yerine getirmek.
+                To fulfill the App&#39;s core functions of searching and
+                presenting historical information.
               </li>
+              <li>To fix app errors and enhance the user experience.</li>
               <li>
-                Uygulama hatalarını gidermek ve kullanıcı deneyimini
-                geliştirmek.
-              </li>
-              <li>
-                Uygulamamızı ücretsiz sunabilmek amacıyla reklam hizmetleri
-                sağlamak.
+                To provide advertising services so we can offer our App for
+                free.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              4. Üçüncü Taraf Hizmetleri ve Veri Paylaşımı
+              4. Third-Party Services and Data Sharing
             </h2>
             <p className="mb-4">
-              Hizmet kalitemizi artırmak ve uygulamayı ücretsiz sunabilmek için
-              endüstri standardı olan güvenilir üçüncü taraf sağlayıcılarla
-              çalışıyoruz. Bu sağlayıcılar kendi gizlilik politikalarına
-              sahiptir:
+              To improve our service quality and keep the App free, we work with
+              reliable, industry-standard third-party providers. These providers
+              have their own privacy policies:
             </p>
             <ul className="list-disc pl-6 space-y-3 mb-4">
               <li>
                 <strong className="text-gray-900">
-                  Veritabanı ve Kimlik Doğrulama (Supabase):
+                  Database and Authentication (Supabase):
                 </strong>{" "}
-                Kullanıcı girişleri ve veritabanı güvenliğimiz Supabase
-                altyapısı kullanılarak sağlanır. Şifreleriniz, bizim
-                okuyamayacağımız şekilde (şifrelenerek) güvenli sunucularda
-                saklanır.
+                User logins and database security are provided using the
+                Supabase infrastructure. Your passwords are encrypted and stored
+                on secure servers in a way that we cannot read.
               </li>
               <li>
                 <strong className="text-gray-900">
-                  Reklam Hizmetleri (Google AdMob):
+                  Advertising Services (Google AdMob):
                 </strong>{" "}
-                Uygulama içerisinde reklam gösterebilmek için Google AdMob
-                kullanıyoruz. AdMob, size daha uygun reklamlar sunabilmek
-                amacıyla cihazınızın reklam kimliğini kullanabilir. Bu özelliği
-                dilediğiniz zaman cihazınızın ayarlar (Gizlilik &gt; Takip /
-                Reklamlar) bölümünden kapatabilirsiniz.
+                We use Google AdMob to display advertisements within the App.
+                AdMob may use your device&#39;s advertising ID to serve you more
+                relevant ads. You can disable this feature at any time from your
+                device&#39;s settings (Privacy &gt; Tracking / Ads).
               </li>
             </ul>
             <p>
-              Biz, kullanıcı verilerinizi kesinlikle satmayız, kiralamayız veya
-              bu politikada belirtilenler dışında üçüncü taraflarla paylaşmayız.
+              We absolutely do not sell, rent, or share your user data with
+              third parties except as outlined in this policy.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              5. Veri Güvenliği ve Silme Hakkı
+              5. Data Security and Right to Deletion
             </h2>
             <p>
-              Kişisel verilerinizin yetkisiz erişime, değiştirilmeye veya
-              silinmeye karşı korunması için gerekli teknik önlemleri alıyoruz.
-              Dilediğiniz zaman, uygulama içerisindeki &quot;Profil &gt; Hesabı
-              Sil&quot; seçeneğini kullanarak veya bizimle iletişime geçerek
-              hesabınızın ve tüm kişisel verilerinizin kalıcı olarak silinmesini
-              talep edebilirsiniz.
+              We take the necessary technical measures to protect your personal
+              data against unauthorized access, modification, or deletion. You
+              can request the permanent deletion of your account and all
+              personal data at any time by using the &quot;Profile &gt; Delete
+              Account&quot; option within the App or by contacting us.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              6. İletişim
+              6. Contact
             </h2>
             <p>
-              Bu Gizlilik Politikası hakkında sorularınız, endişeleriniz veya
-              talepleriniz varsa, bizimle iletişime geçmekten çekinmeyin:
+              If you have any questions, concerns, or requests regarding this
+              Privacy Policy, please do not hesitate to contact us:
             </p>
             <div className="mt-4">
-              <strong className="text-gray-900">E-posta: </strong>
+              <strong className="text-gray-900">Email: </strong>
               <a
                 href="mailto:nordikvictor.01@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
