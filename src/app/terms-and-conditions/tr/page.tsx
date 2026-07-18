@@ -6,7 +6,7 @@ export default function TermsAndConditions() {
           Zaman Atlası Şartlar ve Koşullar
         </h1>
         <p className="text-sm mb-8 text-gray-500">
-          Son Güncelleme: 1 Mayıs 2026
+          Son Güncelleme: 6 Temmuz 2026
         </p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
@@ -71,18 +71,19 @@ export default function TermsAndConditions() {
             </ul>
           </section>
 
+          {/* 🚀 GÜNCELLENEN KISIM: Reklam kelimeleri tamamen temizlendi */}
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              4. Krediler ve Reklam Sistemi (Uygulama Ekonomisi)
+              4. Krediler ve Uygulama Ekonomisi
             </h2>
             <p className="mb-4">
-              Uygulamamız hem ücretsiz (&quot;Free Credits&quot; - Reklam
-              destekli) hem de premium özellikleri bir arada sunabilir.
+              Uygulamamız kullanıcılara belirli limitler dahilinde ücretsiz
+              kullanım hakları sunmaktadır.
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
-                Kullanıcılara tanınan ücretsiz günlük arama hakları veya reklam
-                izleme yoluyla kazanılan (&quot;Ad Credits&quot;) haklar,
+                Kullanıcılara tanınan ücretsiz günlük kullanım hakları veya
+                uygulama içi etkinliklerle kazanılan ek krediler (yedek haklar),
                 tarafımızca önceden haber verilmeksizin değiştirilebilir veya
                 sınırlandırılabilir.
               </li>
@@ -146,10 +147,10 @@ export default function TermsAndConditions() {
             <p>
               Bu Şartlar ve Koşullar ile ilgili her türlü sorunuz için bizimle{" "}
               <a
-                href="mailto:nordikvictor.01@gmail.com"
+                href="mailto:supportpastport@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
               >
-                nordikvictor.01@gmail.com
+                supportpastport@gmail.com
               </a>{" "}
               adresi üzerinden iletişime geçebilirsiniz.
             </p>

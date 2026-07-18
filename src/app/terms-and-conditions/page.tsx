@@ -5,7 +5,7 @@ export default function TermsAndConditions() {
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
           Time Atlas Terms and Conditions
         </h1>
-        <p className="text-sm mb-8 text-gray-500">Last Updated: May 1, 2026</p>
+        <p className="text-sm mb-8 text-gray-500">Last Updated: July 6, 2026</p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
           <section>
@@ -69,19 +69,20 @@ export default function TermsAndConditions() {
             </ul>
           </section>
 
+          {/* 🚀 GÜNCELLENEN KISIM: Reklam kelimeleri İngilizce metinden de temizlendi */}
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              4. Credits and Ad System (App Economy)
+              4. Credits and App Economy
             </h2>
             <p className="mb-4">
-              Our App may offer a combination of both free (&quot;Free
-              Credits&quot; - ad-supported) and premium features.
+              Our App provides users with free usage allocations within specific
+              limits.
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
-                Free daily search allocations granted to users or credits earned
-                by watching ads (&quot;Ad Credits&quot;) may be changed or
-                limited by us at any time without prior notice.
+                Free daily usage rights granted to users or additional credits
+                (backup credits) earned through in-app activities may be changed
+                or limited by us at any time without prior notice.
               </li>
               <li>
                 Earned credits cannot be converted into real money, transferred
@@ -142,10 +143,10 @@ export default function TermsAndConditions() {
               For any questions regarding these Terms and Conditions, you can
               contact us at{" "}
               <a
-                href="mailto:nordikvictor.01@gmail.com"
+                href="mailto:supportpastport@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
               >
-                nordikvictor.01@gmail.com
+                supportpastport@gmail.com
               </a>
               .
             </p>

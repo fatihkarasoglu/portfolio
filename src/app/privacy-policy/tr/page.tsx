@@ -6,7 +6,7 @@ export default function PrivacyPolicy() {
           Zaman Atlası Gizlilik Politikası
         </h1>
         <p className="text-sm mb-8 text-gray-500">
-          Son Güncelleme: 1 Mayıs 2026
+          Son Güncelleme: 6 Temmuz 2026
         </p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
@@ -51,8 +51,8 @@ export default function PrivacyPolicy() {
               <li>
                 <strong className="text-gray-900">Cihaz Bilgileri:</strong>{" "}
                 Uygulama performansını ölçmek ve sorunları gidermek amacıyla IP
-                adresiniz, cihaz modeliniz, işletim sistemi sürümünüz ve reklam
-                tanımlayıcılarınız (IDFA/AAID) anonim olarak toplanabilir.
+                adresiniz, cihaz modeliniz ve işletim sistemi sürümünüz anonim
+                olarak toplanabilir.
               </li>
             </ul>
           </section>
@@ -74,10 +74,6 @@ export default function PrivacyPolicy() {
                 Uygulama hatalarını gidermek ve kullanıcı deneyimini
                 geliştirmek.
               </li>
-              <li>
-                Uygulamamızı ücretsiz sunabilmek amacıyla reklam hizmetleri
-                sağlamak.
-              </li>
             </ul>
           </section>
 
@@ -86,10 +82,9 @@ export default function PrivacyPolicy() {
               4. Üçüncü Taraf Hizmetleri ve Veri Paylaşımı
             </h2>
             <p className="mb-4">
-              Hizmet kalitemizi artırmak ve uygulamayı ücretsiz sunabilmek için
-              endüstri standardı olan güvenilir üçüncü taraf sağlayıcılarla
-              çalışıyoruz. Bu sağlayıcılar kendi gizlilik politikalarına
-              sahiptir:
+              Hizmet kalitemizi artırmak için endüstri standardı olan güvenilir
+              üçüncü taraf sağlayıcılarla çalışıyoruz. Bu sağlayıcılar kendi
+              gizlilik politikalarına sahiptir:
             </p>
             <ul className="list-disc pl-6 space-y-3 mb-4">
               <li>
@@ -100,16 +95,6 @@ export default function PrivacyPolicy() {
                 altyapısı kullanılarak sağlanır. Şifreleriniz, bizim
                 okuyamayacağımız şekilde (şifrelenerek) güvenli sunucularda
                 saklanır.
-              </li>
-              <li>
-                <strong className="text-gray-900">
-                  Reklam Hizmetleri (Google AdMob):
-                </strong>{" "}
-                Uygulama içerisinde reklam gösterebilmek için Google AdMob
-                kullanıyoruz. AdMob, size daha uygun reklamlar sunabilmek
-                amacıyla cihazınızın reklam kimliğini kullanabilir. Bu özelliği
-                dilediğiniz zaman cihazınızın ayarlar (Gizlilik &gt; Takip /
-                Reklamlar) bölümünden kapatabilirsiniz.
               </li>
             </ul>
             <p>
@@ -143,10 +128,10 @@ export default function PrivacyPolicy() {
             <div className="mt-4">
               <strong className="text-gray-900">E-posta: </strong>
               <a
-                href="mailto:nordikvictor.01@gmail.com"
+                href="mailto:supportpastport@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
               >
-                nordikvictor.01@gmail.com
+                supportpastport@gmail.com
               </a>
             </div>
           </section>

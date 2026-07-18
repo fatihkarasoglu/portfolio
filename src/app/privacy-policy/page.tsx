@@ -5,7 +5,7 @@ export default function PrivacyPolicy() {
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
           Time Atlas Privacy Policy
         </h1>
-        <p className="text-sm mb-8 text-gray-500">Last Updated: May 1, 2026</p>
+        <p className="text-sm mb-8 text-gray-500">Last Updated: July 6, 2026</p>
 
         <div className="space-y-8 leading-relaxed text-sm md:text-base">
           <section>
@@ -47,8 +47,8 @@ export default function PrivacyPolicy() {
               <li>
                 <strong className="text-gray-900">Device Information:</strong>{" "}
                 To measure app performance and troubleshoot issues, your IP
-                address, device model, operating system version, and advertising
-                identifiers (IDFA/AAID) may be collected anonymously.
+                address, device model, and operating system version may be
+                collected anonymously.
               </li>
             </ul>
           </section>
@@ -67,10 +67,6 @@ export default function PrivacyPolicy() {
                 presenting historical information.
               </li>
               <li>To fix app errors and enhance the user experience.</li>
-              <li>
-                To provide advertising services so we can offer our App for
-                free.
-              </li>
             </ul>
           </section>
 
@@ -79,9 +75,9 @@ export default function PrivacyPolicy() {
               4. Third-Party Services and Data Sharing
             </h2>
             <p className="mb-4">
-              To improve our service quality and keep the App free, we work with
-              reliable, industry-standard third-party providers. These providers
-              have their own privacy policies:
+              To improve our service quality, we work with reliable,
+              industry-standard third-party providers. These providers have
+              their own privacy policies:
             </p>
             <ul className="list-disc pl-6 space-y-3 mb-4">
               <li>
@@ -91,15 +87,6 @@ export default function PrivacyPolicy() {
                 User logins and database security are provided using the
                 Supabase infrastructure. Your passwords are encrypted and stored
                 on secure servers in a way that we cannot read.
-              </li>
-              <li>
-                <strong className="text-gray-900">
-                  Advertising Services (Google AdMob):
-                </strong>{" "}
-                We use Google AdMob to display advertisements within the App.
-                AdMob may use your device&#39;s advertising ID to serve you more
-                relevant ads. You can disable this feature at any time from your
-                device&#39;s settings (Privacy &gt; Tracking / Ads).
               </li>
             </ul>
             <p>
@@ -132,10 +119,10 @@ export default function PrivacyPolicy() {
             <div className="mt-4">
               <strong className="text-gray-900">Email: </strong>
               <a
-                href="mailto:nordikvictor.01@gmail.com"
+                href="mailto:supportpastport@gmail.com"
                 className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
               >
-                nordikvictor.01@gmail.com
+                supportpastport@gmail.com
               </a>
             </div>
           </section>
