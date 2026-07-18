@@ -13,7 +13,6 @@ import {
 } from "react-icons/fa6";
 import { Typewriter } from "react-simple-typewriter";
 
-// --- VERİ YAPILARI ---
 const SOCIAL_LINKS = [
   {
     href: "https://github.com/fatihkarasoglu",
@@ -86,7 +85,6 @@ const PROJECTS = [
   },
 ];
 
-// --- YARDIMCI BİLEŞENLER ---
 const SocialButton = ({
   href,
   icon,
@@ -147,9 +145,7 @@ const ProjectCard = ({ project }: { project: (typeof PROJECTS)[0] }) => (
 export default function Home() {
   return (
     <main className="min-h-screen w-full flex flex-col md:flex-row bg-slate-50 font-sans">
-      {/* SOL PANEL (Derin, Mat Petrol Mavisi) */}
       <div className="md:sticky top-0 w-full md:w-[45%] h-auto md:h-screen flex flex-col justify-center bg-cyan-950 border-r border-cyan-900 shadow-2xl z-10 relative overflow-hidden">
-        {/* LOTTIE ANIMASYONU (Kuşlar) - Gökyüzü hissini güçlendiren efekt */}
         <div className="absolute inset-0 w-full h-full pointer-events-none z-20 flex items-center justify-center opacity-70">
           <iframe
             src="https://lottie.host/embed/c47bf96d-a432-4eb7-a46c-aa9737802a9c/s679d5D55T.json"
@@ -160,9 +156,7 @@ export default function Home() {
           />
         </div>
 
-        {/* İÇERİK KATMANI */}
         <div className="relative z-10 flex flex-col w-full p-6 md:p-12">
-          {/* Profil Fotoğrafı */}
           <div className="flex justify-center items-center relative aspect-square w-full max-w-[380px] mx-auto overflow-hidden rounded-full shadow-2xl bg-cyan-900/50 border-4 border-cyan-800">
             <Image
               src={justme}
@@ -174,12 +168,10 @@ export default function Home() {
             />
           </div>
 
-          {/* İsim */}
           <div className="text-cyan-50 text-4xl md:text-5xl font-extrabold text-center mt-10 tracking-tight drop-shadow-md">
             <h1>FATİH KARAŞOĞLU</h1>
           </div>
 
-          {/* Sosyal Medya Butonları */}
           <div className="flex justify-center items-center py-10">
             <div className="w-full sm:w-[85%] grid grid-cols-3 sm:grid-cols-2 md:grid-cols-3 gap-3 relative z-30">
               {SOCIAL_LINKS.map((social) => (
@@ -190,9 +182,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* SAĞ PANEL (Ferah, Canlı Vurgular) */}
       <div className="overflow-y-auto w-full md:w-[55%] flex flex-col bg-slate-50 p-8 md:p-16 text-slate-900">
-        {/* Başlık Bölümü */}
         <div className="flex flex-col items-center border-b border-slate-200 pb-12 mb-12 relative z-10">
           <h2 className="text-4xl md:text-5xl text-center font-extrabold text-slate-900 h-[50px] tracking-tight">
             <Typewriter
@@ -213,7 +203,6 @@ export default function Home() {
             from Turkey.
           </h3>
 
-          {/* Rozet (Canlı Petrol Tonu) */}
           <div className="mt-6 flex items-center gap-2.5 rounded-full py-2 px-5 text-cyan-800 bg-cyan-100 border border-cyan-200 text-sm font-bold shadow-sm">
             <span className="relative flex h-2.5 w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
@@ -223,7 +212,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Projeler Bölümü */}
         <div className="px-1 md:px-4">
           <div className="flex items-center gap-3 mb-8">
             <div className="w-1.5 h-8 bg-cyan-500 rounded-full"></div>
@@ -239,7 +227,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Footer */}
         <div className="mt-20 border-t border-slate-200 text-center py-8 text-sm font-medium text-slate-500">
           © {new Date().getFullYear()} Fatih Karaşoğlu. Built with Next.js &
           Tailwind CSS.
