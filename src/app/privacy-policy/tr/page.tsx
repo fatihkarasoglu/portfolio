@@ -3,7 +3,7 @@ export default function PrivacyPolicy() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Zaman Atlası Gizlilik Politikası
+          PastPort Gizlilik Politikası
         </h1>
         <p className="text-sm mb-8 text-gray-500">
           Son Güncelleme: 6 Temmuz 2026
@@ -15,13 +15,12 @@ export default function PrivacyPolicy() {
               1. Giriş
             </h2>
             <p>
-              Zaman Atlası (&quot;Uygulama&quot;, &quot;biz&quot;,
-              &quot;bize&quot; veya &quot;bizim&quot;), gizliliğinize büyük önem
-              vermektedir. Bu Gizlilik Politikası, mobil uygulamamızı
-              kullanırken kişisel bilgilerinizin nasıl toplandığını,
-              kullanıldığını ve korunduğunu açıklar. Uygulamamızı kullanarak, bu
-              politikada belirtilen veri işleme faaliyetlerini kabul etmiş
-              olursunuz.
+              PastPort (&quot;Uygulama&quot;, &quot;biz&quot;, &quot;bize&quot;
+              veya &quot;bizim&quot;), gizliliğinize büyük önem vermektedir. Bu
+              Gizlilik Politikası, mobil uygulamamızı kullanırken kişisel
+              bilgilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu
+              açıklar. Uygulamamızı kullanarak, bu politikada belirtilen veri
+              işleme faaliyetlerini kabul etmiş olursunuz.
             </p>
           </section>
 

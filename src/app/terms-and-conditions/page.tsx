@@ -3,7 +3,7 @@ export default function TermsAndConditions() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Time Atlas Terms and Conditions
+          PastPort Terms and Conditions
         </h1>
         <p className="text-sm mb-8 text-gray-500">Last Updated: July 6, 2026</p>
 
@@ -14,9 +14,9 @@ export default function TermsAndConditions() {
             </h2>
             <p>
               By downloading, installing, or using the mobile application named
-              Time Atlas, you declare that you have read, understood, and agree
-              to be bound by these Terms and Conditions. If you do not agree
-              with any part of these terms, please stop using the application
+              PastPort, you declare that you have read, understood, and agree to
+              be bound by these Terms and Conditions. If you do not agree with
+              any part of these terms, please stop using the application
               immediately.
             </p>
           </section>
@@ -26,7 +26,7 @@ export default function TermsAndConditions() {
               2. Nature of Service and Disclaimer
             </h2>
             <p className="mb-4">
-              Time Atlas is an educational and entertainment tool that provides
+              PastPort is an educational and entertainment tool that provides
               users with information about the historical states of specific
               locations (AI-supported content and historical data).
             </p>
@@ -116,7 +116,7 @@ export default function TermsAndConditions() {
               6. Termination of Service
             </h2>
             <p>
-              Time Atlas reserves the right to stop the use of the App, suspend
+              PastPort reserves the right to stop the use of the App, suspend
               your account, or permanently delete it at any time, without prior
               notice and at its sole discretion, if it determines that you have
               violated these terms.

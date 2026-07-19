@@ -3,7 +3,7 @@ export default function PrivacyPolicy() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Time Atlas Privacy Policy
+          PastPort Privacy Policy
         </h1>
         <p className="text-sm mb-8 text-gray-500">Last Updated: July 6, 2026</p>
 
@@ -13,7 +13,7 @@ export default function PrivacyPolicy() {
               1. Introduction
             </h2>
             <p>
-              Time Atlas (&quot;App&quot;, &quot;we&quot;, &quot;us&quot;, or
+              PastPort (&quot;App&quot;, &quot;we&quot;, &quot;us&quot;, or
               &quot;our&quot;) strongly respects your privacy. This Privacy
               Policy explains how your personal information is collected, used,
               and safeguarded when you use our mobile application. By using our

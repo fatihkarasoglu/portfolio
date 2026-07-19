@@ -3,7 +3,7 @@ export default function TermsAndConditions() {
     <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
       <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
         <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          Zaman Atlası Şartlar ve Koşullar
+          PastPort Şartlar ve Koşullar
         </h1>
         <p className="text-sm mb-8 text-gray-500">
           Son Güncelleme: 6 Temmuz 2026
@@ -15,11 +15,11 @@ export default function TermsAndConditions() {
               1. Sözleşmenin Kabulü
             </h2>
             <p>
-              Zaman Atlası adlı mobil uygulamayı indirerek, kurarak veya
-              kullanarak bu Şartlar ve Koşullar&#39;ı okuduğunuzu, anladığınızı
-              ve bunlara bağlı kalmayı kabul ettiğinizi beyan edersiniz. Eğer bu
-              şartların herhangi bir bölümünü kabul etmiyorsanız, lütfen
-              uygulamayı kullanmayı derhal bırakın.
+              PastPort adlı mobil uygulamayı indirerek, kurarak veya kullanarak
+              bu Şartlar ve Koşullar&#39;ı okuduğunuzu, anladığınızı ve bunlara
+              bağlı kalmayı kabul ettiğinizi beyan edersiniz. Eğer bu şartların
+              herhangi bir bölümünü kabul etmiyorsanız, lütfen uygulamayı
+              kullanmayı derhal bırakın.
             </p>
           </section>
 
@@ -28,9 +28,9 @@ export default function TermsAndConditions() {
               2. Hizmetin Doğası ve Sorumluluk Reddi
             </h2>
             <p className="mb-4">
-              Zaman Atlası, kullanıcılara belirli konumların geçmişteki
-              durumları hakkında bilgi (yapay zeka destekli içerik ve tarihi
-              veriler) sunan eğitim ve eğlence amaçlı bir araçtır.
+              PastPort, kullanıcılara belirli konumların geçmişteki durumları
+              hakkında bilgi (yapay zeka destekli içerik ve tarihi veriler)
+              sunan eğitim ve eğlence amaçlı bir araçtır.
             </p>
             <ul className="list-disc pl-6 space-y-3">
               <li>
@@ -71,7 +71,6 @@ export default function TermsAndConditions() {
             </ul>
           </section>
 
-          {/* 🚀 GÜNCELLENEN KISIM: Reklam kelimeleri tamamen temizlendi */}
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
               4. Krediler ve Uygulama Ekonomisi
@@ -120,7 +119,7 @@ export default function TermsAndConditions() {
               6. Hizmetin Sonlandırılması
             </h2>
             <p>
-              Zaman Atlası, dilediği zaman, önceden bildirimde bulunmaksızın ve
+              PastPort, dilediği zaman, önceden bildirimde bulunmaksızın ve
               tamamen kendi takdirine bağlı olarak, bu şartları ihlal ettiğinizi
               tespit etmesi halinde uygulamanın kullanımını durdurma, hesabınızı
               askıya alma veya kalıcı olarak silme hakkını saklı tutar.
