@@ -69,7 +69,6 @@ export default function TermsAndConditions() {
             </ul>
           </section>
 
-          {/* 🚀 GÜNCELLENEN KISIM: Reklam kelimeleri İngilizce metinden de temizlendi */}
           <section>
             <h2 className="text-xl font-semibold mb-3 text-gray-900">
               4. Credits and App Economy
