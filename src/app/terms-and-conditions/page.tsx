@@ -1,157 +1,171 @@
+import type { Metadata } from "next";
+import PastPortLegalLayout from "@/components/PastPortLegalLayout";
+
+export const metadata: Metadata = {
+  title: "PastPort — Terms and Conditions",
+  description:
+    "PastPort mobile application terms and conditions, daily discovery limits, intellectual property, and account rules.",
+  robots: { index: false, follow: false },
+};
+
 export default function TermsAndConditions() {
   return (
-    <main className="min-h-screen w-full bg-gray-50 flex justify-center py-12 px-6 font-sans">
-      <div className="max-w-3xl w-full bg-white text-gray-800 p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
-        <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-900">
-          PastPort Terms and Conditions
-        </h1>
-        <p className="text-sm mb-8 text-gray-500">Last Updated: July 6, 2026</p>
+    <PastPortLegalLayout
+      lang="en"
+      currentPage="terms"
+      title="PastPort Terms and Conditions"
+      subtitle="Last Updated: December 18, 2026"
+    >
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          1. Acceptance of Terms
+        </h2>
+        <p>
+          By downloading, installing, or using the PastPort mobile application,
+          you confirm that you have read, understood, and agreed to be bound by
+          these Terms and Conditions. If you do not agree with any part of these
+          terms, please discontinue use of the App.
+        </p>
+      </section>
 
-        <div className="space-y-8 leading-relaxed text-sm md:text-base">
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              1. Agreement to Terms
-            </h2>
-            <p>
-              By downloading, installing, or using the mobile application named
-              PastPort, you declare that you have read, understood, and agree to
-              be bound by these Terms and Conditions. If you do not agree with
-              any part of these terms, please stop using the application
-              immediately.
-            </p>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          2. Nature of Service and Disclaimer
+        </h2>
+        <p className="mb-4">
+          PastPort is an educational, cultural, and discovery-focused mobile
+          application that provides AI-assisted content about the historical and
+          cultural atmosphere of user-selected locations and years.
+        </p>
+        <ul className="list-disc pl-6 space-y-3">
+          <li>
+            <strong className="text-gray-900">Content Accuracy:</strong> We do
+            not guarantee the absolute accuracy, timeliness, or completeness of
+            AI-generated historical content. Content within the App must not be
+            relied upon as an academic citation, legal reference, or official
+            historical document.
+          </li>
+          <li>
+            <strong className="text-gray-900">Intended Use:</strong> The service
+            is provided strictly for personal, non-commercial use.
+          </li>
+        </ul>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              2. Nature of Service and Disclaimer
-            </h2>
-            <p className="mb-4">
-              PastPort is an educational and entertainment tool that provides
-              users with information about the historical states of specific
-              locations (AI-supported content and historical data).
-            </p>
-            <ul className="list-disc pl-6 space-y-3">
-              <li>
-                <strong className="text-gray-900">Data Accuracy:</strong> We do
-                not guarantee the absolute accuracy or completeness of the
-                historical content provided by the App. The information within
-                the App cannot be used as a substitute for academic research or
-                official documents.
-              </li>
-              <li>
-                <strong className="text-gray-900">Intended Use:</strong> This
-                service is for your personal and non-commercial use only.
-              </li>
-            </ul>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          3. User Accounts and Age Requirement
+        </h2>
+        <p className="mb-4">
+          You must be at least 13 years old and register with accurate
+          information to use the App.
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            You are solely responsible for maintaining the confidentiality of
+            your account credentials (password, verification codes, etc.).
+          </li>
+          <li>
+            You are responsible for all activity occurring under your account.
+          </li>
+          <li>
+            Abusing the service, sending automated requests (bots/scraping), or
+            attempting to bypass service limits is strictly prohibited.
+          </li>
+        </ul>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              3. User Accounts and Responsibilities
-            </h2>
-            <p className="mb-4">
-              You are required to create an account to fully utilize the
-              App&#39;s features.
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                You are entirely responsible for maintaining the confidentiality
-                of your account information (password, etc.).
-              </li>
-              <li>
-                You are responsible for any and all activities that occur under
-                your account.
-              </li>
-              <li>
-                You must not provide misleading or false information when
-                registering.
-              </li>
-            </ul>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          4. Daily Discovery Limits
+        </h2>
+        <p className="mb-4">
+          PastPort provides users with free usage quotas within defined limits
+          (by default, 3 free discoveries per 24 hours).
+        </p>
+        <ul className="list-disc pl-6 space-y-3">
+          <li>
+            Free daily limits or any future additional quota options may be
+            modified or restricted without prior notice to ensure service
+            sustainability.
+          </li>
+          <li>
+            Usage quotas have no monetary value, cannot be exchanged for cash,
+            and cannot be transferred to third parties or other services.
+          </li>
+        </ul>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              4. Credits and App Economy
-            </h2>
-            <p className="mb-4">
-              Our App provides users with free usage allocations within specific
-              limits.
-            </p>
-            <ul className="list-disc pl-6 space-y-3">
-              <li>
-                Free daily usage rights granted to users or additional credits
-                (backup credits) earned through in-app activities may be changed
-                or limited by us at any time without prior notice.
-              </li>
-              <li>
-                Earned credits cannot be converted into real money, transferred
-                to third parties, or used in any other service.
-              </li>
-            </ul>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          5. Intellectual Property and Map Attributions
+        </h2>
+        <p>
+          All application designs, source code, UI components, and brand assets
+          belong to Fatih Karaşoğlu or respective licensors. You may not copy,
+          redistribute, or reverse-engineer the App without authorization. Map
+          data displayed in the App is provided by © OpenStreetMap contributors
+          and powered by OpenFreeMap.
+        </p>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              5. Intellectual Property Rights
-            </h2>
-            <p>
-              All content, design, texts, graphics, algorithms, and software
-              codes of the App belong to{" "}
-              <a
-                href="https://www.linkedin.com/in/fatihkarasoglu/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
-              >
-                Fatih Karaşoğlu
-              </a>{" "}
-              or its licensors and are protected by international copyright
-              laws. You may not copy, modify, or reverse engineer the App.
-            </p>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          6. Account Termination and Deletion
+        </h2>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            You may permanently delete your account at any time via{" "}
+            <strong className="text-gray-900">Profile &gt; Delete Account</strong>{" "}
+            inside the App, or by submitting a request to{" "}
+            <a
+              href="mailto:supportpastport@gmail.com"
+              className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-semibold"
+            >
+              supportpastport@gmail.com
+            </a>
+            .
+          </li>
+          <li>
+            PastPort reserves the right to suspend or permanently terminate
+            accounts found to be in violation of these terms or engaging in
+            abusive behavior.
+          </li>
+        </ul>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              6. Termination of Service
-            </h2>
-            <p>
-              PastPort reserves the right to stop the use of the App, suspend
-              your account, or permanently delete it at any time, without prior
-              notice and at its sole discretion, if it determines that you have
-              violated these terms.
-            </p>
-          </section>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">
+          7. Changes to Terms
+        </h2>
+        <p>
+          We may update these Terms and Conditions when necessary. Continued use
+          of the App after updated terms are published constitutes your
+          acceptance of the revised terms.
+        </p>
+      </section>
 
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              7. Changes
-            </h2>
-            <p>
-              We may update these Terms and Conditions at any time. In the event
-              of significant changes, we will notify you within the App or
-              through other channels. By continuing to use the App after
-              updates, you accept the new terms.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-xl font-semibold mb-3 text-gray-900">
-              8. Contact
-            </h2>
-            <p>
-              For any questions regarding these Terms and Conditions, you can
-              contact us at{" "}
-              <a
-                href="mailto:supportpastport@gmail.com"
-                className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
-              >
-                supportpastport@gmail.com
-              </a>
-              .
-            </p>
-          </section>
-        </div>
-      </div>
-    </main>
+      <section>
+        <h2 className="text-xl font-semibold mb-3 text-gray-900">8. Contact</h2>
+        <p className="mb-4">
+          For any questions regarding these Terms and Conditions, please contact
+          us:
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong className="text-gray-900">Developer:</strong> Fatih Karaşoğlu
+          </li>
+          <li>
+            <strong className="text-gray-900">Email:</strong>{" "}
+            <a
+              href="mailto:supportpastport@gmail.com"
+              className="text-blue-600 hover:text-blue-800 hover:underline transition-colors font-medium"
+            >
+              supportpastport@gmail.com
+            </a>
+          </li>
+        </ul>
+      </section>
+    </PastPortLegalLayout>
   );
 }

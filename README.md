@@ -26,6 +26,24 @@ This repository contains the source code for my personal portfolio website. It s
 
 To run this portfolio project locally, follow these steps:
 
-1. Clone the repository:
+1. Clone the repository and navigate to the project directory:
 ```bash
-   git clone [https://github.com/fatihkarasoglu/portfolio.git](https://github.com/fatihkarasoglu/portfolio.git)
+git clone https://github.com/fatihkarasoglu/portfolio.git
+cd portfolio
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the local development server:
+```bash
+npm run dev
+```
+
+4. Run linting and production build:
+```bash
+npm run lint
+npm run build
+```
