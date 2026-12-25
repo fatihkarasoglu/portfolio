@@ -10,6 +10,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-editorial-serif);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +24,36 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes podcast-wave {
+  0%,
+  100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1.2);
+  }
+}
+
+.podcast-card:hover .podcast-wave-bar,
+.podcast-card:focus-within .podcast-wave-bar {
+  animation: podcast-wave 1.15s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes status-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.status-dot-halo {
+  animation: status-breathe 2.8s ease-in-out infinite;
 }
