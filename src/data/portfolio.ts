@@ -113,19 +113,19 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
   {
-    id: "snake-game",
-    title: "Snake Game",
+    id: "retro-snake-3310",
+    title: "Retro Snake 3310",
     description:
-      "A nostalgic and mobile-compatible reproduction of the iconic Nokia 3310 snake game simulation.",
-    stack: ["React", "CSS", "GitHub Pages"],
+      "Retro 3310 Snake recreation featuring a decoupled TypeScript engine, monochrome Canvas LCD, input buffering, and tactile mobile controls.",
+    stack: ["React", "TypeScript", "Vite", "Canvas", "Vitest"],
     links: [
       {
         label: "Live Demo",
-        href: "https://fatihkarasoglu.github.io/snake-game-with-react/",
+        href: "https://fatihkarasoglu.github.io/retro-snake-3310/",
       },
       {
         label: "GitHub",
-        href: "https://github.com/fatihkarasoglu/snake-game-with-react",
+        href: "https://github.com/fatihkarasoglu/retro-snake-3310",
       },
     ],
   },
@@ -134,14 +134,14 @@ export const PROJECTS: ProjectItem[] = [
 export const CAPABILITIES: CapabilityGroup[] = [
   {
     category: "FRONTEND",
-    items: "React, Next.js, TypeScript, Tailwind CSS, MUI, i18n",
+    items: "React, Next.js, TypeScript, Vite, Tailwind CSS",
   },
   {
     category: "MOBILE",
-    items: "React Native, iOS & Android, Chart Kit",
+    items: "React Native, Expo, iOS & Android",
   },
   {
-    category: "BACKEND & TOOLS",
-    items: "Supabase, OpenFreeMap, AI Workflows, Accessibility (WCAG)",
+    category: "BACKEND & ENGINEERING",
+    items: "Supabase, Accessibility (WCAG), UI Architecture, AI Workflows",
   },
 ];
