@@ -124,7 +124,8 @@ export default function Home() {
                     title="Flying Birds Animation"
                     aria-hidden="true"
                     tabIndex={-1}
-                    className="pointer-events-none absolute inset-0 z-20 h-full w-full -translate-y-4 scale-150 border-0 opacity-80"
+                    className="pointer-events-none absolute inset-0 z-20 h-full w-full border-0 opacity-90"
+                    style={{ transform: "translateY(-2rem) scale(3.8)" }}
                   />
                 </div>
 

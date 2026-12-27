@@ -99,8 +99,8 @@ export const PROJECTS: ProjectItem[] = [
     id: "text-genius",
     title: "Text Genius",
     description:
-      "Comprehensive web tool for text analysis with detailed statistics on characters, words, sentences, pronouns, and longest words.",
-    stack: ["React", "Tailwind CSS", "MUI", "i18n"],
+      "Client-side bilingual text analysis studio featuring Intl.Segmenter metrics, locale-aware transforms, and secure JSON/CSV report exports.",
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "Vitest"],
     links: [
       {
         label: "Live Demo",
