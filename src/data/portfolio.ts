@@ -86,9 +86,13 @@ export const PROJECTS: ProjectItem[] = [
     id: "active-mind",
     title: "Active Mind",
     description:
-      "Mobile application dedicated to elderly well-being with personalized health tracking charts and cognitive puzzle games.",
-    stack: ["React Native", "Tailwind CSS", "TypeScript", "Chart Kit"],
+      "Privacy-first, WCAG-accessible bilingual wellness app for older adults featuring SVG blood pressure charts, local medication reminders, offline cognitive games, and PDF reports.",
+    stack: ["React Native", "Expo", "TypeScript", "Expo Router", "Vitest"],
     links: [
+      {
+        label: "Docs & Support",
+        href: "https://fatihkarasoglu.github.io/active-mind-app/",
+      },
       {
         label: "GitHub",
         href: "https://github.com/fatihkarasoglu/active-mind-app",
